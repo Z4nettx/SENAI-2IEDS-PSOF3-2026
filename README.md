@@ -15,8 +15,12 @@ Os projetos deste repositório são **tentativas de integração** do Liveable. 
 
 ## Conteúdo
 
-- [Liveable-01-Sprint1](Liveable-01-Sprint1): documentação da primeira sprint
-- [Liveable-02-Laravel](Liveable-02-Laravel): projeto Laravel do Liveable
-- [Liveable-03-Laravel-Teste](Liveable-03-Laravel-Teste): versão de teste do projeto Laravel
-- [Liveable-04-Imob-Integrado](Liveable-04-Imob-Integrado): tentativa de integração com back-end, front-end, banco de dados e documentação
-- [Liveable-05-Integracao](Liveable-05-Integracao): nova tentativa de integração entre `liveable-backend` e `liveable-frontend`
+As pastas estão em ordem de criação.
+
+- [Liveable-01-API-Auth](Liveable-01-API-Auth): API de autenticação
+- [Liveable-02-Laravel-Version](Liveable-02-Laravel-Version): versão do projeto em Laravel
+- [Liveable-03-Sprint1](Liveable-03-Sprint1): documentação da primeira sprint
+- [Liveable-04-Laravel](Liveable-04-Laravel): projeto Laravel do Liveable
+- [Liveable-05-Laravel-Teste](Liveable-05-Laravel-Teste): versão de teste do projeto Laravel
+- [Liveable-06-Imob-Integrado](Liveable-06-Imob-Integrado): tentativa de integração com back-end, front-end, banco de dados e documentação
+- [Liveable-07-Integracao](Liveable-07-Integracao): nova tentativa de integração entre `liveable-backend` e `liveable-frontend`
